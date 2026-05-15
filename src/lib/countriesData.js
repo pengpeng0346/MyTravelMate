@@ -1,0 +1,57 @@
+const countryCityMap = {
+	'Argentina': ['Buenos Aires', 'Mendoza', 'Bariloche', 'Cordoba', 'Ushuaia'],
+	'Australia': ['Sydney', 'Melbourne', 'Brisbane', 'Perth', 'Adelaide'],
+	'Austria': ['Vienna', 'Salzburg', 'Innsbruck', 'Graz', 'Linz'],
+	'Belgium': ['Brussels', 'Bruges', 'Antwerp', 'Ghent'],
+	'Brazil': ['Rio de Janeiro', 'Sao Paulo', 'Salvador', 'Brasilia', 'Manaus'],
+	'Cambodia': ['Siem Reap', 'Phnom Penh'],
+	'Canada': ['Toronto', 'Vancouver', 'Montreal', 'Quebec City', 'Ottawa'],
+	'Chile': ['Santiago', 'Valparaiso', 'San Pedro de Atacama'],
+	'China': ['Beijing', 'Shanghai', 'Xi\'an', 'Chengdu', 'Guangzhou'],
+	'Colombia': ['Bogota', 'Cartagena', 'Medellin'],
+	'Croatia': ['Dubrovnik', 'Split', 'Zagreb', 'Hvar'],
+	'Czech Republic': ['Prague', 'Brno', 'Cesky Krumlov'],
+	'Denmark': ['Copenhagen', 'Aarhus', 'Odense'],
+	'Egypt': ['Cairo', 'Luxor', 'Aswan', 'Alexandria', 'Hurghada'],
+	'Finland': ['Helsinki', 'Rovaniemi', 'Turku'],
+	'France': ['Paris', 'Nice', 'Lyon', 'Marseille', 'Bordeaux', 'Strasbourg'],
+	'Germany': ['Berlin', 'Munich', 'Hamburg', 'Frankfurt', 'Cologne', 'Dresden'],
+	'Greece': ['Athens', 'Santorini', 'Mykonos', 'Thessaloniki', 'Heraklion'],
+	'Hong Kong': ['Hong Kong'], // Added Hong Kong as an independent country
+	'Hungary': ['Budapest', 'Debrecen', 'Eger'],
+	'Iceland': ['Reykjavik', 'Akureyri', 'Vik'],
+	'India': ['New Delhi', 'Mumbai', 'Jaipur', 'Agra', 'Bangalore'],
+	'Indonesia': ['Bali', 'Jakarta', 'Yogyakarta', 'Lombok'],
+	'Ireland': ['Dublin', 'Cork', 'Galway', 'Killarney'],
+	'Italy': ['Rome', 'Venice', 'Florence', 'Milan', 'Naples', 'Turin'],
+	'Japan': ['Tokyo', 'Kyoto', 'Osaka', 'Sapporo', 'Yokohama', 'Hiroshima'],
+	'Macau': ['Macau'],
+	'Malaysia': ['Kuala Lumpur', 'Penang', 'Langkawi', 'Malacca'],
+	'Mexico': ['Mexico City', 'Cancun', 'Playa del Carmen', 'Puerto Vallarta', 'Tulum'],
+	'Morocco': ['Marrakech', 'Casablanca', 'Fes', 'Tangier', 'Chefchaouen'],
+	'Netherlands': ['Amsterdam', 'Rotterdam', 'The Hague', 'Utrecht', 'Eindhoven'],
+	'New Zealand': ['Auckland', 'Queenstown', 'Wellington', 'Christchurch', 'Rotorua'],
+	'Norway': ['Oslo', 'Bergen', 'Tromso', 'Stavanger'],
+	'Peru': ['Lima', 'Cusco', 'Arequipa'],
+	'Philippines': ['Manila', 'Cebu', 'Boracay', 'Palawan'],
+	'Poland': ['Warsaw', 'Krakow', 'Gdansk', 'Wroclaw'],
+	'Portugal': ['Lisbon', 'Porto', 'Faro', 'Sintra', 'Madeira'],
+	'Singapore': ['Singapore'],
+	'South Africa': ['Cape Town', 'Johannesburg', 'Durban', 'Pretoria', 'Kruger National Park'],
+	'South Korea': ['Seoul', 'Busan', 'Incheon', 'Jeju City', 'Gyeongju'],
+	'Spain': ['Barcelona', 'Madrid', 'Seville', 'Valencia', 'Granada', 'Bilbao'],
+	'Sweden': ['Stockholm', 'Gothenburg', 'Malmo', 'Uppsala'],
+	'Switzerland': ['Zurich', 'Geneva', 'Lucerne', 'Bern', 'Basel'],
+	'Thailand': ['Bangkok', 'Chiang Mai', 'Phuket', 'Pattaya', 'Krabi'],
+	'Turkey': ['Istanbul', 'Cappadocia', 'Antalya', 'Izmir', 'Bodrum'],
+	'United Arab Emirates': ['Dubai', 'Abu Dhabi', 'Sharjah'],
+	'United Kingdom': ['London', 'Edinburgh', 'Manchester', 'Liverpool', 'Glasgow', 'Bristol'],
+	'United States': ['New York', 'Los Angeles', 'Chicago', 'San Francisco', 'Miami', 'Las Vegas', 'Boston', 'Seattle'],
+	'Vietnam': ['Hanoi', 'Ho Chi Minh City', 'Da Nang', 'Hoi An', 'Ha Long Bay']
+};
+
+export const countries = Object.keys(countryCityMap).sort();
+
+export const getCities = (country) => {
+	return countryCityMap[country] ? countryCityMap[country].sort() : [];
+};

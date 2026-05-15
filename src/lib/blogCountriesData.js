@@ -1,0 +1,45 @@
+export const blogCountries = [
+  { name: "Argentina", code: "AR", cities: ["Buenos Aires", "Mendoza", "Bariloche", "Córdoba"] },
+  { name: "Australia", code: "AU", cities: ["Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide", "Gold Coast"] },
+  { name: "Austria", code: "AT", cities: ["Vienna", "Salzburg", "Innsbruck", "Graz"] },
+  { name: "Belgium", code: "BE", cities: ["Brussels", "Bruges", "Ghent", "Antwerp"] },
+  { name: "Brazil", code: "BR", cities: ["Rio de Janeiro", "São Paulo", "Salvador", "Brasília", "Fortaleza"] },
+  { name: "Canada", code: "CA", cities: ["Toronto", "Vancouver", "Montreal", "Ottawa", "Calgary", "Quebec City"] },
+  { name: "China", code: "CN", cities: ["Beijing", "Shanghai", "Xi'an", "Chengdu", "Guangzhou"] },
+  { name: "Croatia", code: "HR", cities: ["Dubrovnik", "Split", "Zagreb", "Hvar"] },
+  { name: "Czech Republic", code: "CZ", cities: ["Prague", "Brno", "Cesky Krumlov"] },
+  { name: "Denmark", code: "DK", cities: ["Copenhagen", "Aarhus", "Odense"] },
+  { name: "Egypt", code: "EG", cities: ["Cairo", "Luxor", "Aswan", "Alexandria", "Hurghada"] },
+  { name: "France", code: "FR", cities: ["Paris", "Lyon", "Marseille", "Nice", "Bordeaux", "Strasbourg", "Avignon"] },
+  { name: "Germany", code: "DE", cities: ["Berlin", "Munich", "Hamburg", "Frankfurt", "Cologne", "Heidelberg"] },
+  { name: "Greece", code: "GR", cities: ["Athens", "Santorini", "Mykonos", "Crete", "Rhodes"] },
+  { name: "India", code: "IN", cities: ["Delhi", "Mumbai", "Jaipur", "Agra", "Varanasi", "Goa"] },
+  { name: "Indonesia", code: "ID", cities: ["Bali", "Jakarta", "Yogyakarta", "Lombok"] },
+  { name: "Ireland", code: "IE", cities: ["Dublin", "Galway", "Cork", "Killarney"] },
+  { name: "Italy", code: "IT", cities: ["Rome", "Milan", "Venice", "Florence", "Naples", "Turin", "Verona", "Amalfi Coast"] },
+  { name: "Japan", code: "JP", cities: ["Tokyo", "Kyoto", "Osaka", "Hiroshima", "Sapporo", "Fukuoka", "Nara"] },
+  { name: "Mexico", code: "MX", cities: ["Mexico City", "Cancun", "Playa del Carmen", "Oaxaca", "Tulum"] },
+  { name: "Morocco", code: "MA", cities: ["Marrakech", "Fes", "Casablanca", "Chefchaouen"] },
+  { name: "Netherlands", code: "NL", cities: ["Amsterdam", "Rotterdam", "The Hague", "Utrecht"] },
+  { name: "New Zealand", code: "NZ", cities: ["Auckland", "Queenstown", "Wellington", "Christchurch"] },
+  { name: "Norway", code: "NO", cities: ["Oslo", "Bergen", "Tromsø", "Stavanger"] },
+  { name: "Peru", code: "PE", cities: ["Cusco", "Lima", "Machu Picchu", "Arequipa"] },
+  { name: "Portugal", code: "PT", cities: ["Lisbon", "Porto", "Algarve", "Sintra"] },
+  { name: "Singapore", code: "SG", cities: ["Singapore"] },
+  { name: "South Africa", code: "ZA", cities: ["Cape Town", "Johannesburg", "Durban", "Kruger National Park"] },
+  { name: "South Korea", code: "KR", cities: ["Seoul", "Busan", "Jeju", "Incheon", "Gyeongju"] },
+  { name: "Spain", code: "ES", cities: ["Madrid", "Barcelona", "Seville", "Valencia", "Bilbao", "Granada", "Mallorca"] },
+  { name: "Sweden", code: "SE", cities: ["Stockholm", "Gothenburg", "Malmö"] },
+  { name: "Switzerland", code: "CH", cities: ["Zurich", "Geneva", "Lucerne", "Interlaken", "Zermatt"] },
+  { name: "Thailand", code: "TH", cities: ["Bangkok", "Chiang Mai", "Phuket", "Krabi", "Koh Samui"] },
+  { name: "Turkey", code: "TR", cities: ["Istanbul", "Cappadocia", "Antalya", "Bodrum"] },
+  { name: "United Arab Emirates", code: "AE", cities: ["Dubai", "Abu Dhabi"] },
+  { name: "United Kingdom", code: "GB", cities: ["London", "Manchester", "Edinburgh", "Liverpool", "Birmingham", "Bath", "Oxford"] },
+  { name: "United States", code: "US", cities: ["New York", "Los Angeles", "Chicago", "Miami", "San Francisco", "Las Vegas", "Seattle", "Austin", "Boston", "New Orleans"] },
+  { name: "Vietnam", code: "VN", cities: ["Hanoi", "Ho Chi Minh City", "Hoi An", "Da Nang", "Halong Bay"] }
+];
+
+export const getBlogCities = (countryName) => {
+  const country = blogCountries.find(c => c.name === countryName);
+  return country ? country.cities : [];
+};

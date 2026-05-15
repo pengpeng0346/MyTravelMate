@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+body {
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* 
+  Global overrides for Blog Content Image Alignment 
+  Ensures published blogs respect text-align styling on images
+*/
+.prose img {
+  display: inline-block; /* Default fallback */
+  margin: 0;
+}
+
+/* Center Aligned Images in Published Content */
+.prose p[style*="text-align: center"] img,
+.prose p[style*="text-align:center"] img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Right Aligned Images in Published Content */
+.prose p[style*="text-align: right"] img,
+.prose p[style*="text-align:right"] img {
+  display: block;
+  margin-left: auto;
+  margin-right: 0;
+}
